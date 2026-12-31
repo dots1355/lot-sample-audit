@@ -1,0 +1,26 @@
+{
+  "draw_sha256": "6b6239da1b84e8f72d758cb5a6f4be5a1e0f3cd291ec3025eed2fb5a2c36524c",
+  "criteria_sha256": "c15f749b7aff695e230cf210ad52d7cc74ff3203101dc6096bf5e64de6e024b7",
+  "observations": [
+    {
+      "unit_id": "example-02",
+      "observed_sha256": "b743cbe1bb107033458694774ad7146dec3f339346803159e2c58f55e2ac67dc",
+      "status": "pass"
+    },
+    {
+      "unit_id": "example-03",
+      "observed_sha256": "c509a1e728f019899e4a40503ac62872d9373c6a7719c48054941a7e8c298815",
+      "status": "pass"
+    },
+    {
+      "unit_id": "example-01",
+      "observed_sha256": "2ae2f0decb81fc1ec7b1dcbc19912b19605e312b725268f01de9d6614d2d8926",
+      "status": "pass"
+    },
+    {
+      "unit_id": "example-06",
+      "observed_sha256": "e4f95018d3e22aab83b569bec1afdcb3116878e59281c8e8abadd5a599af75f5",
+      "status": "pass"
+    }
+  ]
+}

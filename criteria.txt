@@ -1,0 +1,3 @@
+Synthetic example only: the inspector independently records PASS when a unit
+matches the designated fixture check, FAIL on a confirmed defect, and UNKNOWN
+when evidence is absent. The example does not validate real dataset quality.

@@ -1,0 +1,16 @@
+{
+  "schema": "lot-sample-audit/v1",
+  "plan_sha256": "0c390fe8818c0ab34e81071578e6f0da8008489412530e8a8342b59e3351d0ae",
+  "draw_sha256": "6b6239da1b84e8f72d758cb5a6f4be5a1e0f3cd291ec3025eed2fb5a2c36524c",
+  "results_sha256": "f833969253c90b451b2d166797174b52dcf750dd7a0236d8923e6a1740865f9a",
+  "population_size": 8,
+  "sample_size": 4,
+  "max_defects": 0,
+  "alpha": "1/20",
+  "passed": 4,
+  "failed": 0,
+  "unresolved_ids": [],
+  "decision": "accept",
+  "upper_defective_count": 3,
+  "upper_defective_fraction": "3/8"
+}

@@ -1,0 +1,36 @@
+{
+  "synthetic_N": 4000,
+  "p_zero_at_10_D_200": 0.5983819520819174,
+  "thresholds": [
+    {
+      "D": 400,
+      "n": 29,
+      "p_zero_at_n": 0.0465704248844952,
+      "p_zero_at_n_minus_one": 0.05178547806305009
+    },
+    {
+      "D": 200,
+      "n": 58,
+      "p_zero_at_n": 0.049937782776586156,
+      "p_zero_at_n_minus_one": 0.05260611207269015
+    },
+    {
+      "D": 80,
+      "n": 146,
+      "p_zero_at_n": 0.04954069007838345,
+      "p_zero_at_n_minus_one": 0.05059055900719687
+    },
+    {
+      "D": 40,
+      "n": 288,
+      "p_zero_at_n": 0.04957961953460556,
+      "p_zero_at_n_minus_one": 0.05011955549468839
+    }
+  ],
+  "upper_count_zero_of_58": 199,
+  "independent_draw": {
+    "matched": 58,
+    "population": 4000,
+    "draw_sha256": "e26e6c29708d0f05e2c1c8c61e4f95879a36e59eefd71f85ff6866c40633d207"
+  }
+}
