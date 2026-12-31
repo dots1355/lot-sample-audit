@@ -1,0 +1,48 @@
+{
+  "plan": {
+    "schema": "lot-sample-audit/v1",
+    "lot_id": "synthetic-v1",
+    "criteria_sha256": "c15f749b7aff695e230cf210ad52d7cc74ff3203101dc6096bf5e64de6e024b7",
+    "sample_size": 4,
+    "max_defects": 0,
+    "alpha": "1/20",
+    "duplicate_policy": "reject",
+    "units": [
+      {
+        "unit_id": "example-00",
+        "sha256": "1113f0a94f45c4b068876e9175f687b08b2229c50182a579027424158ff392f9"
+      },
+      {
+        "unit_id": "example-01",
+        "sha256": "2ae2f0decb81fc1ec7b1dcbc19912b19605e312b725268f01de9d6614d2d8926"
+      },
+      {
+        "unit_id": "example-02",
+        "sha256": "b743cbe1bb107033458694774ad7146dec3f339346803159e2c58f55e2ac67dc"
+      },
+      {
+        "unit_id": "example-03",
+        "sha256": "c509a1e728f019899e4a40503ac62872d9373c6a7719c48054941a7e8c298815"
+      },
+      {
+        "unit_id": "example-04",
+        "sha256": "902354f92110cc4d52066b7208477aad5369253428307d41dec25e00786ee52d"
+      },
+      {
+        "unit_id": "example-05",
+        "sha256": "934d45eaaa2ae466c98d644bbf925073ea62c6bf87ac92dc759153fb97bdc59d"
+      },
+      {
+        "unit_id": "example-06",
+        "sha256": "e4f95018d3e22aab83b569bec1afdcb3116878e59281c8e8abadd5a599af75f5"
+      },
+      {
+        "unit_id": "example-07",
+        "sha256": "415321d1faa7ec8a2c3adfd1773e55db9087372dbf5eec69b1a14af9a508301b"
+      }
+    ]
+  },
+  "plan_sha256": "0c390fe8818c0ab34e81071578e6f0da8008489412530e8a8342b59e3351d0ae",
+  "duplicate_payload_groups": {},
+  "population_size": 8
+}
